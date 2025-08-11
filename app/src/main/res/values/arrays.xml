@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="age_array">
+        <item>Select Age</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+        <item>23</item>
+        <item>24</item>
+        <item>25</item>
+    </string-array>
+
+    <string-array name="country_array">
+        <item>Select Country</item>
+        <item>Canada</item>
+        <item>United States</item>
+        <item>Mexico</item>
+        <item>Spain</item>
+        <item>Colombia</item>
+        <item>Argentina</item>
+    </string-array>
+
+    <string-array name="city_array">
+        <item>Select City</item>
+        <item>Toronto</item>
+        <item>New York</item>
+        <item>Mexico City</item>
+        <item>Madrid</item>
+        <item>Bogota</item>
+        <item>Buenos Aires</item>
+    </string-array>
+
+    <string-array name="questions_array">
+        <item>Select a question</item>
+        <item>What is my name?</item>
+        <item>What is my family name?</item>
+        <item>What is my full name?</item>
+        <item>What year was I born?</item>
+        <item>What city am I living in?</item>
+        <item>What country am I living in?</item>
+    </string-array>
+</resources>
